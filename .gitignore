@@ -1,0 +1,36 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Backend - Spring Boot
+demo/target/
+demo/.mvn/
+demo/mvnw
+demo/mvnw.cmd
+demo/*.jar
+demo/*.log
+
+# Frontend - Node
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Git
+.git/
+
+# OS
+*.class
+.classpath
+.project
+.settings
