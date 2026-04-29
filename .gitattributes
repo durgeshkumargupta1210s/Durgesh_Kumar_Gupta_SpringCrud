@@ -1,0 +1,13 @@
+# Explicitly tell GitHub to recognize Java files
+*.java linguist-language=Java
+*.xml linguist-language=Java
+demo/** linguist-language=Java
+
+# Mark frontend as JavaScript
+frontend/** linguist-language=JavaScript
+*.js linguist-language=JavaScript
+*.jsx linguist-language=JavaScript
+
+# CSS and HTML
+*.css linguist-language=CSS
+*.html linguist-language=HTML
